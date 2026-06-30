@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block contenido %}
+
+<section class="formulario">
+    <h2>Agregar contacto</h2>
+    <form action="{{ url_for('agregar') }}" method="POST">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="text" name="telefono" placeholder="Telefono">
+        <input type="email" name="correo" placeholder="Correo">
+        <button type="submit">Guardar</button>
+    </form>
+</section>
+
+<section class="busqueda">
+    <h2>Buscar contacto</h2>
+    <form action="{{ url_for('buscar') }}" method="GET">
+        <input type="text" name="q" placeholder="Buscar por nombre" value="{{ termino }}">
+        <button type="submit">Buscar</button>
+    </form>
+</section>
+
+<section class="lista">
+    <h2>Contactos ({{ contactos|length }})</h2>
+
+    {% if contactos %}
+    <table>
+        <tr>
+            <th>Nombre</th>
+            <th>Telefono</th>
+            <th>Correo</th>
+            <th>Accion</th>
+        </tr>
+        {% for c in contactos %}
+        <tr>
+            <td>{{ c['nombre'] }}</td>
+            <td>{{ c['telefono'] }}</td>
+            <td>{{ c['correo'] }}</td>
+            <td><a href="{{ url_for('eliminar', contacto_id=c['id']) }}">Eliminar</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% else %}
+    <p>No hay contactos registrados todavia.</p>
+    {% endif %}
+</section>
+
+{% endblock %}

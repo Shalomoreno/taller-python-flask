@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f0f4f3;
+    color: #1c1c1c;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #763947;
+    color: white;
+    padding: 24px 32px;
+}
+
+header h1 {
+    margin: 0 0 4px 0;
+}
+
+header p {
+    margin: 0;
+    opacity: 0.85;
+    font-size: 0.9rem;
+}
+
+main {
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+section {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    margin-top: 0;
+    color: #763947;
+    font-size: 1.1rem;
+}
+
+form {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+input[type="text"],
+input[type="email"] {
+    flex: 1;
+    min-width: 140px;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+button {
+    background-color: #763947;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+button:hover {
+    background-color: #763947;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #f7f7f7;
+}
+
+td a {
+    color: #c0392b;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    color: #888;
+    font-size: 0.85rem;
+    padding: 20px 0 40px 0;
+}
