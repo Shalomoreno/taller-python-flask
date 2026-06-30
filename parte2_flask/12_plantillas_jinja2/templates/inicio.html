@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Punto 12 - Jinja2</title>
+</head>
+<body>
+    <h1>Lista de productos ({{ total }})</h1>
+
+    {% if lista %}
+        <ul>
+        {% for p in lista %}
+            <li>{{ p }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>No hay productos para mostrar.</p>
+    {% endif %}
+</body>
+</html>
